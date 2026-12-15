@@ -1,0 +1,30 @@
+[
+{
+"pokemonID":1,
+"name":"Pikachu",
+"type":"Electric",
+"about":"An electric Pokemon",
+"image":"images/pikachu.png"
+},
+{
+"pokemonID":2,
+"name":"Charmander",
+"type":"Fire",
+"about":"A fire Pokemon",
+"image":"images/charmander.png"
+},
+{
+"pokemonID":3,
+"name":"Squirtle",
+"type":"Water",
+"about":"A water Pokemon",
+"image":"images/squirtle.png"
+},
+{
+"pokemonID":4,
+"name":"",
+"type":"null",
+"about":"null",
+"image":"null"
+}
+]
